@@ -1,5 +1,6 @@
 Welcome to the DS3232RTC_setBBSQW wiki!
 
+for 'zero-power' arduino:
 
   - circuit like in DS3231 Switching power mos-mos.jpg
   - when mosfet off: ~2uA from cr2032, when on: ~5uA
