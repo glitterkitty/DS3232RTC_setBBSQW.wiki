@@ -36,7 +36,7 @@ for 'zero-power' arduino:
   - action led: p-ch mosfet drain - led - res - gnd
   - mosfet stage force on button: gnd - button - n-ch mosfet source
 
-working demo code: 
+demo code: examples/alarm-interrupt-mosfet-stage.ino
 
-schematic tbd
+schematic: tbd
 
