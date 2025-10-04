@@ -36,7 +36,8 @@ for 'zero-power' arduino:
   - action led: p-ch mosfet drain - led - res - gnd
   - mosfet stage force on button: gnd - button - n-ch mosfet source
 
-demo code: examples/alarm-interrupt-mosfet-stage.ino
+demo code: [alarm-interrupt-mosfet-stage.ino](https://github.com/glitterkitty/DS3232RTC_setBBSQW/wiki)
+
 
 schematic: tbd
 
