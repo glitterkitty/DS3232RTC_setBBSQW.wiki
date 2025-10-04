@@ -17,8 +17,9 @@ note: with an ftdi connected to arduino and PC, current draw from
 
 
 setBBSQW function added, see https://forum.arduino.cc/t/ds3231-rtc-no-interrupts-on-battery-zs-042-module/527951/11
-
+circuit from: https://forum.arduino.cc/t/switching-power-with-a-ds3231-rtc-module/687050/4
 big THX to 
+ - [ShermanP](https://forum.arduino.cc/u/shermanp)
  - [Riva](https://forum.arduino.cc/u/riva) 
  - [jremington](https://forum.arduino.cc/u/jremington)
  - [sirDragonHeart](https://forum.arduino.cc/u/sirdragonheart) 
