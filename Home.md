@@ -42,5 +42,4 @@ for 'zero-power' arduino:
 
 demo code: [alarm-interrupt-mosfet-stage.ino](https://github.com/glitterkitty/DS3232RTC_setBBSQW/blob/master/examples/alarm-interrupt-mosfet-stage/alarm-interrupt-mosfet-stage.ino)
 
-schematic: tbd
-
+schematic: [here](https://github.com/glitterkitty/DS3232RTC_setBBSQW/wiki/Schematic)
